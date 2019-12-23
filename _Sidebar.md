@@ -1,1 +1,1 @@
-A
+[A](https://github.com/yamada3/Mugicha/wiki/A)
